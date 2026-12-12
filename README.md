@@ -1,2 +1,24 @@
-# ai-subscription-price-tracker
-Daily automated price tracker for ChatGPT Plus/Pro, Claude Pro, Gemini Pro/Ultra, and Grok subscriptions (powered by qingsubijia.top)
+# AI Subscription Price Tracker (ChatGPT / Claude / Gemini / Grok)
+
+[![Update AI Subscription Prices](https://github.com/zl837599323-sudo/ai-subscription-price-tracker/actions/workflows/update-prices.yml/badge.svg)](https://github.com/zl837599323-sudo/ai-subscription-price-tracker/actions/workflows/update-prices.yml)
+
+每日自动追踪主流 AI 会员订阅（ChatGPT Plus / Pro / Team、OpenAI Codex、Claude Pro、Gemini Pro / Ultra、Grok Super）的**官方直充参考价 vs 全网渠道底价、带质保起价与 30 天价格区间**。
+
+Daily automated tracker comparing official retail pricing vs verified market floor & warranty-backed floor prices for major AI subscriptions.
+
+- 📊 **实时行情周报 / Live Market Report**: https://qingsubijia.top/market
+- 🔌 **开放数据接口 / Public JSON API**: https://qingsubijia.top/api/public/prices.json
+- 🔐 **纯本地 2FA/TOTP 工具**: https://qingsubijia.top/tools/2fa
+- 🧮 **AI 订阅成本计算器**: https://qingsubijia.top/tools/cost
+
+## 最新全网价格快照 / Latest Price Snapshot
+
+<!-- PRICE_TABLE_START -->
+_Updating via GitHub Actions..._
+<!-- PRICE_TABLE_END -->
+
+## 数据说明 / Methodology
+
+1. 数据来源于 [清溯比价 (qingsubijia.top)](https://qingsubijia.top/) 的公开行情接口，已自动过滤非正价/教程/死号等噪声报价。
+2. **市场最低价** 包含拼车、成品号等全形态报价；**带质保起价** 仅统计明确标注质保条款的在售商家。
+3. 本仓库仅作公开价格指数追踪与历史归档，不构成任何交易背书。
