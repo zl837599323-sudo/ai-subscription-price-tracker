@@ -19,18 +19,19 @@ Daily automated AI subscription & card-shop price comparison radar tracking offi
 ## 最新全网 AI 比价快照 / Latest Price Snapshot
 
 <!-- PRICE_TABLE_START -->
-_Updated at: `2026-12-12T06:03:13.659Z` (UTC)_
+_Updated at: `2026-12-16T13:38:18.300Z` (UTC)_
 
 | 套餐 / Plan | 官方参考 / Official | 市场最低 / Floor | 带质保起价 / Warranty | 较官方省 / Save | 30天区间 / 30d Range | 详情 / Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT Plus | $20 (≈¥145) | **¥15.4** | ¥15.4 | 89% | ¥15.17 – ¥27.75 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
-| ChatGPT Pro | $200 (≈¥1450) | **¥649** | ¥649 | 55% | ¥648 – ¥2990 | [查看比价](https://qingsubijia.top/plans/chatgpt-pro) |
-| OpenAI Codex | $20 (≈¥145) | **¥14.85** | ¥27 | 90% | ¥37.5 – ¥1430 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
-| ChatGPT Team | $30 (≈¥218) | **¥14** | ¥14 | 94% | ¥10.4 – ¥42 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
-| Claude Pro | $20 (≈¥145) | **¥221** | ¥221 | -52% | ¥305 – ¥500.5 | [查看比价](https://qingsubijia.top/plans/claude-pro) |
-| Gemini Pro | $20 (≈¥145) | **¥80** | ¥80 | 45% | ¥26.5 – ¥804.99 | [查看比价](https://qingsubijia.top/plans/gemini-pro) |
-| Gemini Ultra / Antigravity | $250 (≈¥1810) | **¥493.5** | ¥493.5 | 73% | ¥286.99 – ¥840 | [查看比价](https://qingsubijia.top/plans/gemini-ultra) |
-| Grok Super / Premium | $30 (≈¥218) | **¥38.84** | ¥38.84 | 82% | ¥30.38 – ¥75.77 | [查看比价](https://qingsubijia.top/plans/grok-super) |
+| ChatGPT Plus | $20 (≈¥145) | **¥4.4** | ¥4.4 | 97% | ¥4.4 – ¥21 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
+| ChatGPT Pro | $200 (≈¥1450) | **¥165** | ¥165 | 89% | ¥176 – ¥1085 | [查看比价](https://qingsubijia.top/plans/chatgpt-pro) |
+| OpenAI Codex | $20 (≈¥145) | **¥14** | ¥14 | 90% | ¥13.33 – ¥1430 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
+| ChatGPT Team | $30 (≈¥218) | **¥28** | ¥28 | 87% | ¥10.5 – ¥57.5 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
+| Claude Pro | $20 (≈¥145) | **¥193.7** | ¥193.7 | -34% | ¥172 – ¥500.5 | [查看比价](https://qingsubijia.top/plans/claude-pro) |
+| Gemini Pro | $20 (≈¥145) | **¥22.5** | ¥22.5 | 84% | ¥16.37 – ¥43 | [查看比价](https://qingsubijia.top/plans/gemini-pro) |
+| Gemini Ultra / Antigravity | $250 (≈¥1810) | **¥492** | ¥492 | 73% | ¥381.15 – ¥748 | [查看比价](https://qingsubijia.top/plans/gemini-ultra) |
+| Grok Super / Premium | $30 (≈¥218) | **¥54** | ¥54 | 75% | ¥45 – ¥468 | [查看比价](https://qingsubijia.top/plans/grok-super) |
+| Muse AI | - | **¥0.9** | ¥0.9 | - | ¥0.88 – ¥24.5 | [查看比价](https://qingsubijia.top/plans/muse) |
 <!-- PRICE_TABLE_END -->
 
 ## 数据说明 / Methodology
