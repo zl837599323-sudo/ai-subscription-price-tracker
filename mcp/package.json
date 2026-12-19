@@ -1,0 +1,14 @@
+{
+  "name": "qingsu-price-mcp",
+  "version": "1.0.0",
+  "description": "清溯AI比价网 (qingsubijia.top) 零依赖开源 MCP Server：在 Claude / Cursor 中实时查询 ChatGPT Plus、Claude Pro、Gemini Pro/Ultra、Grok、Muse AI 最低价与官方对比",
+  "type": "module",
+  "bin": {
+    "qingsu-price-mcp": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["ai比价", "ai比价网", "mcp", "chatgpt-plus", "claude-pro", "gemini-pro", "qingsubijia"],
+  "license": "MIT"
+}
