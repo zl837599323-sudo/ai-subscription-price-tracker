@@ -40,3 +40,8 @@ _Updated at: `2026-12-19T08:16:46.879Z` (UTC)_
 1. 数据来源于 [清溯AI比价网 (qingsubijia.top)](https://qingsubijia.top/) 的公开行情接口，已自动过滤非正价/教程/死号等噪声报价。
 2. **市场最低价** 包含拼车、成品号等全形态报价；**带质保起价** 仅统计明确标注质保条款的在售商家。
 3. 本仓库仅作公开价格指数追踪与历史归档，不构成任何交易背书。
+## 浏览器免费插件 & MCP Server
+
+- **Firefox 官方商店**：[清溯AI比价助手 (Firefox Add-ons)](https://addons.mozilla.org/zh-CN/firefox/addon/qingsu-ai-price/)
+- **Microsoft Edge 官方商店**：[清溯AI比价助手 (Edge Add-ons)](https://microsoftedge.microsoft.com/addons/detail/jngjmgnbfdkockicghpeddjdpidngaad)
+- **开源 MCP Server**：见本仓库 [`mcp/`](./mcp/README.md)，支持在 Claude Desktop / Cursor 中直接查询 [AI比价网](https://qingsubijia.top/) 实时最低价。
