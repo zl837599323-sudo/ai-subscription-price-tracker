@@ -19,20 +19,20 @@ Daily automated AI subscription & card-shop price comparison radar tracking offi
 ## 最新全网 AI 比价快照 / Latest Price Snapshot
 
 <!-- PRICE_TABLE_START -->
-_Updated at: `2026-12-20T08:31:27.943Z` (UTC)_
+_Updated at: `2026-12-21T09:21:21.051Z` (UTC)_
 
 | 套餐 / Plan | 官方参考 / Official | 市场最低 / Floor | 带质保起价 / Warranty | 较官方省 / Save | 30天区间 / 30d Range | 详情 / Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT Plus | $20 (≈¥145) | **¥6.9** | ¥6.9 | 95% | ¥6 – ¥19.5 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
+| ChatGPT Plus | $20 (≈¥145) | **¥8.48** | ¥8.48 | 94% | ¥4.24 – ¥17.5 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
 | ChatGPT Pro | $200 (≈¥1450) | **¥165** | ¥165 | 89% | ¥176 – ¥3180 | [查看比价](https://qingsubijia.top/plans/chatgpt-pro) |
-| OpenAI Codex | $20 (≈¥145) | **¥14.85** | ¥21.28 | 90% | ¥13.33 – ¥635 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
-| ChatGPT Team | $30 (≈¥218) | **¥28** | ¥28 | 87% | ¥12 – ¥120 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
+| OpenAI Codex | $20 (≈¥145) | **¥14** | ¥14 | 90% | ¥13.33 – ¥665 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
+| ChatGPT Team | $30 (≈¥218) | **¥28** | ¥28 | 87% | ¥10 – ¥56.5 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
 | Claude Pro | $20 (≈¥145) | **¥184.8** | ¥184.8 | -27% | ¥172 – ¥403 | [查看比价](https://qingsubijia.top/plans/claude-pro) |
 | Gemini Pro | $20 (≈¥145) | **¥55.8** | ¥55.8 | 62% | ¥17 – ¥179.4 | [查看比价](https://qingsubijia.top/plans/gemini-pro) |
-| Gemini Ultra 成品号 / 20x 家庭组 | $250 (≈¥1810) | **¥722.4** | ¥722.4 | 60% | ¥500 – ¥1755 | [查看比价](https://qingsubijia.top/plans/gemini-ultra) |
-| Antigravity 反重力代充 | $20 (≈¥145) | **¥21** | ¥26.43 | 86% | ¥26.4 – ¥658.9 | [查看比价](https://qingsubijia.top/plans/antigravity) |
-| Grok Super / Premium | $30 (≈¥218) | **¥54** | ¥54 | 75% | ¥45 – ¥468 | [查看比价](https://qingsubijia.top/plans/grok-super) |
-| Muse AI | - | **¥1.76** | ¥1.76 | - | ¥0.88 – ¥24.5 | [查看比价](https://qingsubijia.top/plans/muse) |
+| Gemini Ultra 成品号 / 20x 家庭组 | $250 (≈¥1810) | **¥705.6** | ¥705.6 | 61% | ¥500 – ¥1729 | [查看比价](https://qingsubijia.top/plans/gemini-ultra) |
+| Antigravity 反重力代充 | $20 (≈¥145) | **¥21** | ¥64 | 86% | ¥40 – ¥812.5 | [查看比价](https://qingsubijia.top/plans/antigravity) |
+| Grok Super / Premium | $30 (≈¥218) | **¥76.8** | ¥76.8 | 65% | ¥45 – ¥468 | [查看比价](https://qingsubijia.top/plans/grok-super) |
+| Muse AI | - | **¥0.99** | ¥0.99 | - | ¥0.88 – ¥27.04 | [查看比价](https://qingsubijia.top/plans/muse) |
 <!-- PRICE_TABLE_END -->
 
 ## 数据说明 / Methodology
