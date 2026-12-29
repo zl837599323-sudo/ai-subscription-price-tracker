@@ -1,7 +1,7 @@
 {
   "ok": true,
   "site": "https://qingsubijia.top",
-  "updated_at": "2026-12-29T06:37:19.178Z",
+  "updated_at": "2026-12-29T09:49:54.804Z",
   "market_url": "https://qingsubijia.top/market",
   "tools": [
     {
@@ -23,13 +23,13 @@
       "official_note": "OpenAI 官方 $20/月",
       "market_floor": 9.43,
       "warranty_floor": 9.43,
-      "median_price": 53.3,
+      "median_price": 54.6,
       "high_price": 151.98,
-      "spu_count": 65,
+      "spu_count": 62,
       "shop_count": 5,
       "discount_vs_official_pct": 93,
       "min_30d": 4.05,
-      "max_30d": 23,
+      "max_30d": 24.5,
       "delta_7d_pct": 175,
       "forms": [
         {
@@ -37,7 +37,7 @@
           "label": "接码/验证",
           "min": 9.43,
           "max": 151.98,
-          "count": 39
+          "count": 40
         },
         {
           "key": "api",
@@ -45,13 +45,6 @@
           "min": 19.8,
           "max": 121,
           "count": 9
-        },
-        {
-          "key": "exclusive",
-          "label": "独享账号",
-          "min": 26.54,
-          "max": 57.82,
-          "count": 6
         },
         {
           "key": "account",
@@ -66,6 +59,13 @@
           "min": 64.9,
           "max": 125.4,
           "count": 5
+        },
+        {
+          "key": "exclusive",
+          "label": "独享账号",
+          "min": 35.28,
+          "max": 57.82,
+          "count": 2
         }
       ],
       "url": "https://qingsubijia.top/plans/chatgpt-plus"
@@ -81,7 +81,7 @@
       "warranty_floor": 143,
       "median_price": 1100,
       "high_price": 4108,
-      "spu_count": 48,
+      "spu_count": 49,
       "shop_count": 5,
       "discount_vs_official_pct": 90,
       "min_30d": 165,
@@ -100,7 +100,7 @@
           "label": "代充/直充",
           "min": 654.5,
           "max": 3965,
-          "count": 21
+          "count": 22
         },
         {
           "key": "sms",
@@ -126,14 +126,14 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "OpenAI Plus/Pro 含 Codex，起价 $20/月",
-      "market_floor": 14.85,
-      "warranty_floor": 32.49,
+      "market_floor": 11.13,
+      "warranty_floor": 11.13,
       "median_price": 704,
       "high_price": 3540,
-      "spu_count": 25,
+      "spu_count": 26,
       "shop_count": 6,
-      "discount_vs_official_pct": 90,
-      "min_30d": 10.64,
+      "discount_vs_official_pct": 92,
+      "min_30d": 10.27,
       "max_30d": 270,
       "delta_7d_pct": -66.2,
       "forms": [
@@ -147,9 +147,9 @@
         {
           "key": "sms",
           "label": "接码/验证",
-          "min": 39.2,
+          "min": 11.13,
           "max": 270,
-          "count": 6
+          "count": 7
         },
         {
           "key": "recharge",
@@ -175,30 +175,30 @@
       "official_usd": 30,
       "official_cny": 218,
       "official_note": "OpenAI Team $25–$30/席位/月",
-      "market_floor": 11.13,
-      "warranty_floor": 11.13,
-      "median_price": 52,
+      "market_floor": 10.88,
+      "warranty_floor": 10.88,
+      "median_price": 45.46,
       "high_price": 279,
-      "spu_count": 7,
-      "shop_count": 4,
+      "spu_count": 8,
+      "shop_count": 3,
       "discount_vs_official_pct": 95,
       "min_30d": 10.27,
-      "max_30d": 52,
-      "delta_7d_pct": 64.7,
+      "max_30d": 55,
+      "delta_7d_pct": -10.2,
       "forms": [
+        {
+          "key": "sms",
+          "label": "接码/验证",
+          "min": 10.88,
+          "max": 58.5,
+          "count": 4
+        },
         {
           "key": "api",
           "label": "API / 额度",
           "min": 16.39,
           "max": 279,
           "count": 4
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 11.13,
-          "max": 56.25,
-          "count": 3
         }
       ],
       "url": "https://qingsubijia.top/plans/chatgpt-team"
@@ -266,16 +266,16 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "Google One AI Pro $19.99/月",
-      "market_floor": 55.8,
-      "warranty_floor": 55.8,
+      "market_floor": 56.25,
+      "warranty_floor": 56.25,
       "median_price": 162.15,
       "high_price": 193.75,
-      "spu_count": 12,
+      "spu_count": 11,
       "shop_count": 3,
-      "discount_vs_official_pct": 62,
-      "min_30d": 22,
+      "discount_vs_official_pct": 61,
+      "min_30d": 32.5,
       "max_30d": 195,
-      "delta_7d_pct": 75.8,
+      "delta_7d_pct": -44.1,
       "forms": [
         {
           "key": "api",
@@ -290,13 +290,6 @@
           "min": 100.8,
           "max": 162.15,
           "count": 4
-        },
-        {
-          "key": "account",
-          "label": "成品号",
-          "min": 55.8,
-          "max": 55.8,
-          "count": 1
         },
         {
           "key": "exclusive",
@@ -369,7 +362,7 @@
       "median_price": 442.5,
       "high_price": 1725,
       "spu_count": 13,
-      "shop_count": 3,
+      "shop_count": 2,
       "discount_vs_official_pct": 79,
       "min_30d": 18,
       "max_30d": 271,
@@ -427,9 +420,9 @@
       "spu_count": 12,
       "shop_count": 2,
       "discount_vs_official_pct": 65,
-      "min_30d": 45,
+      "min_30d": 68.5,
       "max_30d": 700,
-      "delta_7d_pct": 1455.6,
+      "delta_7d_pct": 921.9,
       "forms": [
         {
           "key": "api",
@@ -464,13 +457,13 @@
       "official_note": "Muse AI 成品号与 Token 额度实时行情",
       "market_floor": 1.12,
       "warranty_floor": 1.12,
-      "median_price": 4.4,
+      "median_price": 4.5,
       "high_price": 53.6,
-      "spu_count": 26,
-      "shop_count": 5,
+      "spu_count": 28,
+      "shop_count": 4,
       "discount_vs_official_pct": null,
       "min_30d": 0.88,
-      "max_30d": 37.6,
+      "max_30d": 24.5,
       "delta_7d_pct": 158.7,
       "forms": [
         {
@@ -478,27 +471,27 @@
           "label": "接码/验证",
           "min": 1.16,
           "max": 53.6,
-          "count": 11
+          "count": 14
         },
         {
           "key": "api",
           "label": "API / 额度",
           "min": 1.12,
           "max": 6.3,
-          "count": 10
+          "count": 8
+        },
+        {
+          "key": "other",
+          "label": "其他规格",
+          "min": 3,
+          "max": 40,
+          "count": 3
         },
         {
           "key": "account",
           "label": "成品号",
           "min": 3,
-          "max": 24,
-          "count": 2
-        },
-        {
-          "key": "other",
-          "label": "其他规格",
-          "min": 20,
-          "max": 40,
+          "max": 22.5,
           "count": 2
         },
         {

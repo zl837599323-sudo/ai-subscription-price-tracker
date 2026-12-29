@@ -9,20 +9,20 @@
 ## 最新全网 AI 比价快照 / Latest Price Snapshot
 
 <!-- PRICE_TABLE_START -->
-_Updated at: `2026-12-29T06:37:19.178Z` (UTC)_
+_Updated at: `2026-12-29T09:49:54.804Z` (UTC)_
 
 | 套餐 / Plan | 官方参考 / Official | 市场最低 / Floor | 带质保起价 / Warranty | 较官方省 / Save | 30天区间 / 30d Range | 详情 / Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT Plus | $20 (≈¥145) | **¥9.43** | ¥9.43 | 93% | ¥4.05 – ¥23 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
+| ChatGPT Plus | $20 (≈¥145) | **¥9.43** | ¥9.43 | 93% | ¥4.05 – ¥24.5 | [查看比价](https://qingsubijia.top/plans/chatgpt-plus) |
 | ChatGPT Pro | $200 (≈¥1450) | **¥143** | ¥143 | 90% | ¥165 – ¥3180 | [查看比价](https://qingsubijia.top/plans/chatgpt-pro) |
-| OpenAI Codex | $20 (≈¥145) | **¥14.85** | ¥32.49 | 90% | ¥10.64 – ¥270 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
-| ChatGPT Team | $30 (≈¥218) | **¥11.13** | ¥11.13 | 95% | ¥10.27 – ¥52 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
+| OpenAI Codex | $20 (≈¥145) | **¥11.13** | ¥11.13 | 92% | ¥10.27 – ¥270 | [查看比价](https://qingsubijia.top/plans/openai-codex) |
+| ChatGPT Team | $30 (≈¥218) | **¥10.88** | ¥10.88 | 95% | ¥10.27 – ¥55 | [查看比价](https://qingsubijia.top/plans/chatgpt-team) |
 | Claude Pro | $20 (≈¥145) | **¥153.7** | ¥153.7 | -6% | ¥153 – ¥403 | [查看比价](https://qingsubijia.top/plans/claude-pro) |
-| Gemini Pro | $20 (≈¥145) | **¥55.8** | ¥55.8 | 62% | ¥22 – ¥195 | [查看比价](https://qingsubijia.top/plans/gemini-pro) |
+| Gemini Pro | $20 (≈¥145) | **¥56.25** | ¥56.25 | 61% | ¥32.5 – ¥195 | [查看比价](https://qingsubijia.top/plans/gemini-pro) |
 | Gemini Ultra 成品号 / 20x 家庭组 | $250 (≈¥1810) | **¥297.7** | ¥297.7 | 84% | ¥196 – ¥1729 | [查看比价](https://qingsubijia.top/plans/gemini-ultra) |
 | Antigravity 反重力代充 | $20 (≈¥145) | **¥30.6** | ¥30.66 | 79% | ¥18 – ¥271 | [查看比价](https://qingsubijia.top/plans/antigravity) |
-| Grok Super / Premium | $30 (≈¥218) | **¥76.8** | ¥76.8 | 65% | ¥45 – ¥700 | [查看比价](https://qingsubijia.top/plans/grok-super) |
-| Muse AI | - | **¥1.12** | ¥1.12 | - | ¥0.88 – ¥37.6 | [查看比价](https://qingsubijia.top/plans/muse) |
+| Grok Super / Premium | $30 (≈¥218) | **¥76.8** | ¥76.8 | 65% | ¥68.5 – ¥700 | [查看比价](https://qingsubijia.top/plans/grok-super) |
+| Muse AI | - | **¥1.12** | ¥1.12 | - | ¥0.88 – ¥24.5 | [查看比价](https://qingsubijia.top/plans/muse) |
 <!-- PRICE_TABLE_END -->
 
 ## 核心比价入口
