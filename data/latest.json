@@ -1,7 +1,7 @@
 {
   "ok": true,
   "site": "https://qingsubijia.top",
-  "updated_at": "2026-12-31T09:41:37.184Z",
+  "updated_at": "2027-01-01T09:58:59.941Z",
   "market_url": "https://qingsubijia.top/market",
   "tools": [
     {
@@ -21,51 +21,51 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "OpenAI 官方 $20/月",
-      "market_floor": 15.4,
-      "warranty_floor": 15.4,
-      "median_price": 54.6,
+      "market_floor": 25.3,
+      "warranty_floor": 26.29,
+      "median_price": 64.9,
       "high_price": 132.81,
       "spu_count": 67,
-      "shop_count": 8,
-      "discount_vs_official_pct": 89,
-      "min_30d": 4.6,
-      "max_30d": 24.5,
-      "delta_7d_pct": 20.7,
+      "shop_count": 6,
+      "discount_vs_official_pct": 83,
+      "min_30d": 15,
+      "max_30d": 46,
+      "delta_7d_pct": 53.8,
       "forms": [
         {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 26.29,
+          "key": "exclusive",
+          "label": "独享账号",
+          "min": 25.3,
           "max": 132.81,
-          "count": 39
+          "count": 27
         },
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 15.4,
-          "max": 121,
-          "count": 10
+          "key": "account",
+          "label": "成品号",
+          "min": 26.29,
+          "max": 108,
+          "count": 17
         },
         {
           "key": "recharge",
           "label": "代充/直充",
           "min": 64.9,
           "max": 125.4,
-          "count": 7
+          "count": 17
         },
         {
-          "key": "account",
-          "label": "成品号",
-          "min": 30.8,
-          "max": 54.6,
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 46.62,
+          "max": 121.6,
           "count": 5
         },
         {
-          "key": "exclusive",
-          "label": "独享账号",
-          "min": 32.48,
-          "max": 57.82,
-          "count": 3
+          "key": "other",
+          "label": "其他规格",
+          "min": 49,
+          "max": 49,
+          "count": 1
         }
       ],
       "url": "https://qingsubijia.top/plans/chatgpt-plus"
@@ -81,33 +81,26 @@
       "warranty_floor": 195,
       "median_price": 1094.5,
       "high_price": 4108,
-      "spu_count": 52,
-      "shop_count": 6,
+      "spu_count": 51,
+      "shop_count": 5,
       "discount_vs_official_pct": 87,
       "min_30d": 165,
       "max_30d": 3180,
       "delta_7d_pct": 64.1,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 195,
-          "max": 4108,
-          "count": 25
-        },
-        {
           "key": "recharge",
           "label": "代充/直充",
-          "min": 649,
-          "max": 3965,
-          "count": 24
+          "min": 643.5,
+          "max": 4108,
+          "count": 49
         },
         {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 1122,
-          "max": 3355,
-          "count": 2
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 195,
+          "max": 195,
+          "count": 1
         },
         {
           "key": "account",
@@ -126,43 +119,43 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "OpenAI Plus/Pro 含 Codex，起价 $20/月",
-      "market_floor": 11.13,
-      "warranty_floor": 11.13,
+      "market_floor": 14.85,
+      "warranty_floor": 67.2,
       "median_price": 704,
       "high_price": 3540,
-      "spu_count": 21,
+      "spu_count": 24,
       "shop_count": 8,
-      "discount_vs_official_pct": 92,
-      "min_30d": 10.27,
+      "discount_vs_official_pct": 90,
+      "min_30d": 10.64,
       "max_30d": 270,
-      "delta_7d_pct": -14.8,
+      "delta_7d_pct": 246.2,
       "forms": [
-        {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 19.5,
-          "max": 3540,
-          "count": 11
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 11.13,
-          "max": 270,
-          "count": 6
-        },
         {
           "key": "recharge",
           "label": "代充/直充",
-          "min": 704,
-          "max": 3360,
-          "count": 3
+          "min": 117.47,
+          "max": 3540,
+          "count": 16
         },
         {
           "key": "account",
           "label": "成品号",
           "min": 14.85,
-          "max": 14.85,
+          "max": 82.8,
+          "count": 6
+        },
+        {
+          "key": "api",
+          "label": "API / 额度",
+          "min": 19.5,
+          "max": 19.5,
+          "count": 1
+        },
+        {
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 270,
+          "max": 270,
           "count": 1
         }
       ],
@@ -175,22 +168,43 @@
       "official_usd": 30,
       "official_cny": 218,
       "official_note": "OpenAI Team $25–$30/席位/月",
-      "market_floor": 279,
-      "warranty_floor": 279,
-      "median_price": 279,
-      "high_price": 279,
-      "spu_count": 1,
-      "shop_count": 1,
-      "discount_vs_official_pct": -28,
-      "min_30d": 100,
-      "max_30d": 297,
-      "delta_7d_pct": -44.4,
+      "market_floor": 8.4,
+      "warranty_floor": 10.8,
+      "median_price": 28,
+      "high_price": 562.5,
+      "spu_count": 21,
+      "shop_count": 4,
+      "discount_vs_official_pct": 96,
+      "min_30d": 5.6,
+      "max_30d": 52,
+      "delta_7d_pct": 170.8,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 279,
-          "max": 279,
+          "key": "account",
+          "label": "成品号",
+          "min": 8.4,
+          "max": 100.8,
+          "count": 11
+        },
+        {
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 8.75,
+          "max": 270,
+          "count": 8
+        },
+        {
+          "key": "other",
+          "label": "其他规格",
+          "min": 20,
+          "max": 20,
+          "count": 1
+        },
+        {
+          "key": "recharge",
+          "label": "代充/直充",
+          "min": 562.5,
+          "max": 562.5,
           "count": 1
         }
       ],
@@ -203,50 +217,36 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "Anthropic 官方 $20/月",
-      "market_floor": 184.8,
-      "warranty_floor": 184.8,
-      "median_price": 384,
+      "market_floor": 153.7,
+      "warranty_floor": 153.7,
+      "median_price": 342,
       "high_price": 591.5,
-      "spu_count": 9,
+      "spu_count": 14,
       "shop_count": 7,
-      "discount_vs_official_pct": -27,
-      "min_30d": 164.44,
-      "max_30d": 318,
+      "discount_vs_official_pct": -6,
+      "min_30d": 153,
+      "max_30d": 315,
       "delta_7d_pct": 1.1,
       "forms": [
         {
           "key": "recharge",
           "label": "代充/直充",
-          "min": 184.8,
-          "max": 390,
-          "count": 3
+          "min": 153.7,
+          "max": 591.5,
+          "count": 10
         },
         {
           "key": "account",
           "label": "成品号",
-          "min": 366,
+          "min": 336,
           "max": 390.4,
-          "count": 2
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 384,
-          "max": 402,
-          "count": 2
+          "count": 3
         },
         {
           "key": "shared",
           "label": "拼车合租",
           "min": 275,
           "max": 275,
-          "count": 1
-        },
-        {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 591.5,
-          "max": 591.5,
           "count": 1
         }
       ],
@@ -260,49 +260,35 @@
       "official_cny": 145,
       "official_note": "Google One AI Pro $19.99/月",
       "market_floor": 53.32,
-      "warranty_floor": 53.32,
-      "median_price": 169,
+      "warranty_floor": 118.8,
+      "median_price": 162.15,
       "high_price": 193.75,
-      "spu_count": 10,
+      "spu_count": 12,
       "shop_count": 5,
       "discount_vs_official_pct": 63,
-      "min_30d": 22,
+      "min_30d": 17,
       "max_30d": 195,
-      "delta_7d_pct": -20.9,
+      "delta_7d_pct": 66.7,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 143,
+          "key": "recharge",
+          "label": "代充/直充",
+          "min": 118.8,
           "max": 193.75,
-          "count": 5
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 137.76,
-          "max": 162.15,
-          "count": 2
+          "count": 9
         },
         {
           "key": "account",
           "label": "成品号",
           "min": 53.32,
-          "max": 53.32,
-          "count": 1
+          "max": 90,
+          "count": 2
         },
         {
           "key": "exclusive",
           "label": "独享账号",
-          "min": 56.25,
-          "max": 56.25,
-          "count": 1
-        },
-        {
-          "key": "recharge",
-          "label": "代充/直充",
-          "min": 188.5,
-          "max": 188.5,
+          "min": 143,
+          "max": 143,
           "count": 1
         }
       ],
@@ -327,25 +313,11 @@
       "delta_7d_pct": 424.1,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 370.3,
-          "max": 1932,
-          "count": 12
-        },
-        {
           "key": "recharge",
           "label": "代充/直充",
-          "min": 732,
-          "max": 1677,
-          "count": 2
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
           "min": 297.7,
-          "max": 297.7,
-          "count": 1
+          "max": 1932,
+          "count": 15
         }
       ],
       "url": "https://qingsubijia.top/plans/gemini-ultra"
@@ -357,43 +329,50 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "Google AI Pro/Ultra 含 Antigravity 额度",
-      "market_floor": 22.08,
-      "warranty_floor": 22.08,
-      "median_price": 370.3,
+      "market_floor": 19.8,
+      "warranty_floor": 297.7,
+      "median_price": 297.7,
       "high_price": 1725,
-      "spu_count": 14,
+      "spu_count": 15,
       "shop_count": 2,
-      "discount_vs_official_pct": 85,
+      "discount_vs_official_pct": 86,
       "min_30d": 18,
-      "max_30d": 710.2,
-      "delta_7d_pct": -14.3,
+      "max_30d": 271,
+      "delta_7d_pct": -4.8,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 24.7,
+          "key": "recharge",
+          "label": "代充/直充",
+          "min": 297.7,
           "max": 1725,
-          "count": 9
-        },
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 22.08,
-          "max": 297.7,
-          "count": 3
-        },
-        {
-          "key": "other",
-          "label": "其他规格",
-          "min": 23.4,
-          "max": 23.4,
-          "count": 1
+          "count": 8
         },
         {
           "key": "account",
           "label": "成品号",
-          "min": 30.66,
-          "max": 30.66,
+          "min": 24.7,
+          "max": 90,
+          "count": 3
+        },
+        {
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 22.08,
+          "max": 52.5,
+          "count": 2
+        },
+        {
+          "key": "other",
+          "label": "其他规格",
+          "min": 19.8,
+          "max": 19.8,
+          "count": 1
+        },
+        {
+          "key": "exclusive",
+          "label": "独享账号",
+          "min": 143,
+          "max": 143,
           "count": 1
         }
       ],
@@ -418,8 +397,8 @@
       "delta_7d_pct": 921.9,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
+          "key": "recharge",
+          "label": "代充/直充",
           "min": 76.8,
           "max": 1722,
           "count": 10
@@ -441,30 +420,30 @@
       "official_usd": 0,
       "official_cny": 0,
       "official_note": "Muse AI 成品号与 Token 额度实时行情",
-      "market_floor": 1.44,
-      "warranty_floor": 1.44,
+      "market_floor": 2.4,
+      "warranty_floor": 2.4,
       "median_price": 10,
       "high_price": 49.4,
-      "spu_count": 18,
-      "shop_count": 7,
+      "spu_count": 20,
+      "shop_count": 6,
       "discount_vs_official_pct": null,
       "min_30d": 0.97,
       "max_30d": 24.5,
-      "delta_7d_pct": 17.2,
+      "delta_7d_pct": -2.8,
       "forms": [
         {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 1.74,
-          "max": 45.6,
-          "count": 10
+          "key": "exclusive",
+          "label": "独享账号",
+          "min": 2.4,
+          "max": 30,
+          "count": 9
         },
         {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 1.44,
-          "max": 6.3,
-          "count": 3
+          "key": "account",
+          "label": "成品号",
+          "min": 6.3,
+          "max": 47.6,
+          "count": 6
         },
         {
           "key": "other",
@@ -474,10 +453,10 @@
           "count": 3
         },
         {
-          "key": "account",
-          "label": "成品号",
-          "min": 18,
-          "max": 18,
+          "key": "shared",
+          "label": "拼车合租",
+          "min": 34.2,
+          "max": 34.2,
           "count": 1
         },
         {
@@ -498,7 +477,7 @@
       "official_cny": 145,
       "official_note": "Cursor Pro 官方 $20/月",
       "market_floor": 1243,
-      "warranty_floor": 1243,
+      "warranty_floor": null,
       "median_price": 1243,
       "high_price": 1243,
       "spu_count": 1,
@@ -509,8 +488,8 @@
       "delta_7d_pct": 8.1,
       "forms": [
         {
-          "key": "api",
-          "label": "API / 额度",
+          "key": "account",
+          "label": "成品号",
           "min": 1243,
           "max": 1243,
           "count": 1
@@ -526,7 +505,7 @@
       "official_cny": 725,
       "official_note": "Anthropic Claude Max 官方 $100–$200/月",
       "market_floor": 990,
-      "warranty_floor": 990,
+      "warranty_floor": 1322.5,
       "median_price": 1608,
       "high_price": 2640,
       "spu_count": 8,
@@ -541,24 +520,65 @@
           "label": "代充/直充",
           "min": 990,
           "max": 2640,
-          "count": 5
-        },
-        {
-          "key": "api",
-          "label": "API / 额度",
-          "min": 1870,
-          "max": 2400,
-          "count": 2
+          "count": 6
         },
         {
           "key": "shared",
           "label": "拼车合租",
           "min": 1322.5,
-          "max": 1322.5,
-          "count": 1
+          "max": 2400,
+          "count": 2
         }
       ],
       "url": "https://qingsubijia.top/plans/claude-max"
+    },
+    {
+      "slug": "chatgpt-plus-recharge",
+      "title": "ChatGPT Plus 代充",
+      "root": "gpt",
+      "official_usd": 20,
+      "official_cny": 145,
+      "official_note": "支持个人邮箱老号升级或官方直充，保留历史对话记录",
+      "market_floor": null,
+      "warranty_floor": null,
+      "median_price": null,
+      "high_price": null,
+      "spu_count": 0,
+      "shop_count": 0,
+      "discount_vs_official_pct": null,
+      "min_30d": null,
+      "max_30d": null,
+      "delta_7d_pct": null,
+      "forms": [],
+      "url": "https://qingsubijia.top/plans/chatgpt-plus-recharge"
+    },
+    {
+      "slug": "claude-pro-recharge",
+      "title": "Claude Pro 代充",
+      "root": "claude",
+      "official_usd": 20,
+      "official_cny": 145,
+      "official_note": "Anthropic 风控较严，个人号代充需核对质保条款",
+      "market_floor": 153.7,
+      "warranty_floor": 153.7,
+      "median_price": 184.8,
+      "high_price": 191.1,
+      "spu_count": 3,
+      "shop_count": 2,
+      "discount_vs_official_pct": -6,
+      "min_30d": 153,
+      "max_30d": 164.44,
+      "delta_7d_pct": -7,
+      "forms": [
+        {
+          "key": "recharge",
+          "label": "代充/直充",
+          "min": 153.7,
+          "max": 191.1,
+          "count": 3
+        }
+      ],
+      "url": "https://qingsubijia.top/plans/claude-pro-recharge"
     },
     {
       "slug": "kiro",
@@ -567,25 +587,17 @@
       "official_usd": 20,
       "official_cny": 145,
       "official_note": "AWS Kiro IDE 官方 Pro $20/月",
-      "market_floor": 1.82,
-      "warranty_floor": 1.82,
-      "median_price": 1.82,
-      "high_price": 1.82,
-      "spu_count": 1,
-      "shop_count": 6,
-      "discount_vs_official_pct": 99,
-      "min_30d": 1.5,
-      "max_30d": 2.5,
-      "delta_7d_pct": -20,
-      "forms": [
-        {
-          "key": "sms",
-          "label": "接码/验证",
-          "min": 1.82,
-          "max": 1.82,
-          "count": 1
-        }
-      ],
+      "market_floor": null,
+      "warranty_floor": null,
+      "median_price": null,
+      "high_price": null,
+      "spu_count": 0,
+      "shop_count": 0,
+      "discount_vs_official_pct": null,
+      "min_30d": null,
+      "max_30d": null,
+      "delta_7d_pct": null,
+      "forms": [],
       "url": "https://qingsubijia.top/plans/kiro"
     }
   ]
